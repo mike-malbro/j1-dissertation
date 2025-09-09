@@ -1,243 +1,446 @@
 {
   "modules": {
+    "00000000": {
+      "id": "00000000",
+      "name": "general",
+      "type": "General Comment",
+      "active": true,
+      "description": "Google Drive Based Modular Reporting Engineering Notebook"
+    },
     "main.py": {
       "id": "main.py",
-      "name": "Main",
-      "type": "Main",
+      "name": "main.py",
+      "type": "Main Script",
       "active": true,
       "description": "runs every module and compiles a .pdf output for review."
     },
     "module_inputs.json": {
       "id": "module_inputs.json",
-      "name": "module_inputs",
+      "name": "module_inputs.json",
       "type": "database",
-      "active": false,
+      "active": true,
       "description": "a internal database - that the script will use to select active/inactive modules. Update this manually by reading me pasting int in."
     },
-    "00.00": {
-      "id": "00.00",
+    "00.00.00": {
+      "id": "00.00.00",
       "name": "Cover",
       "type": "Module",
       "active": true,
       "path": "00.00_Cover",
-      "description": "Cover page generation"
+      "description": "Cover should read. Arial Font. Left Justified. Report Author: Michael Logan Maloney Position: PhD Student Insitution: Pennsylvania State Univesity Department: Architectural Engineering Labratory: Sustainable Buildings and Societies Labratory (SBS Lab) Advisor: Dr. Wangda Zuo Report Generated on TimestampXXXXX"
     },
-    "00.0A": {
-      "id": "00.0A",
+    "00.0A.00": {
+      "id": "00.0A.00",
       "name": "Module Status Overview",
       "type": "Submodule",
       "active": true,
       "path": "00.00_Cover/00.0A_Module_Status_Overview",
-      "description": "Comprehensive overview of all active and inactive modules before the Table of Contents"
+      "description": "PDF output of active and inactive modules"
     },
-    "00.0B": {
-      "id": "00.0B",
-      "name": "table of contents generator",
+    "00.0B.00": {
+      "id": "00.0B.00",
+      "name": "Table of Contents",
       "type": "Submodule",
       "active": true,
       "path": "00.00_Cover/00.0B_Table_of_Contents_Generator",
       "description": "Table of Contents of the PDF run. Based on Active/Inactive Column Google Sheet."
     },
-    "00.0S": {
-      "id": "00.0S",
+    "00.0S.00": {
+      "id": "00.0S.00",
       "name": "Schedule",
       "type": "Module",
       "active": true,
       "path": "00.0S_Schedule",
-      "description": "Schedule - Download Link: https://docs.google.com/spreadsheets/d/1IGyQ-Jq-aq6kek80Q1rGnb0eoOUqBPVSolDzVZdJI-s/edit?usp=sharing. Download PDF, convert to JPG, insert into document."
+      "description": "Download pdf. Convert PDF to PNG insert.",
+      "ext_link": "https://docs.google.com/spreadsheets/d/1IGyQ-Jq-aq6kek80Q1rGnb0eoOUqBPVSolDzVZdJI-s/edit?usp=sharing"
     },
-    "01.00": {
-      "id": "01.00",
-      "name": "J1 - Journal 1",
+    "01.00.00": {
+      "id": "01.00.00",
+      "name": "J1 - Journal 1 - Cover",
       "type": "Module",
       "active": true,
       "path": "01.00_J1_Journal_1",
-      "description": "The first Journal Paper. This will be the most important. As much of the future work will look at this as a base."
+      "description": "Coverpage for module. Cover shuold read. J1 - Working Title :An Optimal Load Allocation for a Heterogeneous Multi Unit CRAC System in Harrisburg Data Center Room"
     },
-    "01.0A": {
-      "id": "01.0A",
+    "01.0A.00": {
+      "id": "01.0A.00",
       "name": "Abstract",
       "type": "Submodule",
       "active": true,
       "path": "01.00_J1_Journal_1/01.0A_Abstract",
-      "description": "Contain a working title and working abstract of what the work is, which must clearly identify what is the current state of the art, what are its deficiencies, what methods have been applied, what are the results, and what is the lasting contribution of the submission."
+      "description": "Report is a Working Version to devolp the J1 Concept on Paper. Working Abstract J1 Working Title : An Optimal Load Allocation for Multi CRAC for Harrisburg Data Center. Abstract: Data center cooling demands efficient load distribution across Computer Room Air Conditioning (CRAC) units to achieve optimal energy use and balanced equipment runtime. This paper develops a Modelica-based framework for optimal load allocation in a heterogeneous multi-CRAC system—one primary unit and four supplemental split air conditioners—for a 2N · 1 MW data center modeled after a reference facility in Harrisburg, Pennsylvania. Existing models typically address uniform CRAC setups, limiting their ability to handle diverse unit configurations and simultaneous optimization of efficiency and reliability. The proposed approach implements a rule-based load allocation strategy that dynamically assigns cooling loads based on individual unit performance curves, incorporating rotation to even out runtime. Current steady-state results indicate a 15% improvement in energy efficiency compared to conventional controls. Abstract Questions and Response. • what is the current state of the art • what are its deficiencies, • what methods have been applied, • what are the results, and • what is the lasting contribution of the submission."
     },
-    "01.0B": {
-      "id": "01.0B",
+    "01.0B.00": {
+      "id": "01.0B.00",
       "name": "Graphical Abstract",
       "type": "Submodule",
       "active": true,
       "path": "01.00_J1_Journal_1/01.0B_Graphical_Abstract",
-      "description": "Graphical Abstract - Download Link: https://docs.google.com/drawings/d/1-E-Lo4s4F6iZ2LfmdsQgRWTP4AhyuyQTUKa7lW4ucHM/edit. Insert png into pdf as Figure."
+      "description": "Download Link- Insert png into pdf as Figure.",
+      "ext_link": "https://docs.google.com/drawings/d/1-E-Lo4s4F6iZ2LfmdsQgRWTP4AhyuyQTUKa7lW4ucHM/edit"
     },
-
-    "01.0D": {
-      "id": "01.0D",
+    "01.0C.00": {
+      "id": "01.0C.00",
+      "name": "Simulation Summary",
+      "type": "Submodule",
+      "active": false,
+      "path": "01.00_J1_Journal_1/01.0C_Simulation_Summary",
+      "description": "Simulation Summary - DEVELOPMENT"
+    },
+    "01.0D.00": {
+      "id": "01.0D.00",
       "name": "System Schematic",
       "type": "Submodule",
       "active": true,
       "path": "01.00_J1_Journal_1/01.0D_System_Schematic",
-      "description": "System Schematic - Download Link: https://docs.google.com/drawings/d/1qTCK0cqBHrxtbqp_ntYsKlqzfCKB48lm_N1r_IKNZJI/edit. Insert png into pdf as Figure."
+      "description": "Download Link- Insert png into pdf as Figure.",
+      "ext_link": "https://docs.google.com/drawings/d/1qTCK0cqBHrxtbqp_ntYsKlqzfCKB48lm_N1r_IKNZJI/edit"
     },
-    "01.0E": {
-      "id": "01.0E",
+    "01.0E.00": {
+      "id": "01.0E.00",
       "name": "Model Library",
       "type": "Submodule",
       "active": true,
       "path": "01.00_J1_Journal_1/01.0E_Model_Library",
-      "description": "Model Library - Read Sheet: Download Data from Sheet 'model_library' - then process data into a neat table. https://docs.google.com/spreadsheets/d/1q_i0d0X4bdCIv_1Cr6pmbcj4iRqMcsYiPjCxK62E1cA/edit?gid=1907094472#gid=1907094472"
+      "description": "Read Sheet- Donwload Data from Sheet \"model_libary\" - then process data into a neat table",
+      "ext_link": "https://docs.google.com/spreadsheets/d/1q_i0d0X4bdCIv_1Cr6pmbcj4iRqMcsYiPjCxK62E1cA/edit?gid=1907094472#gid=1907094472"
     },
-    "01.0F": {
-      "id": "01.0F",
+    "01.0E.01": {
+      "id": "01.0E.01",
+      "name": "mo_01_Data Center_DX cooled_without_ASE_1N_homogenous - Figure",
+      "type": "Submodule",
+      "active": true,
+      "path": "01.00_J1_Journal_1/01.0E.01_mo_01_Data_Center_DX_cooled_without_ASE_1N_homogenous",
+      "description": "mo_01_Data Center_DX cooled_without_ASE_1N_homogenous - Figure",
+      "ext_link": "https://docs.google.com/drawings/d/1P6be-G9qq5yPdPBGwFF-H38EXmlyKe2j0QvuKAm04kg/edit"
+    },
+    "01.0E.02": {
+      "id": "01.0E.02",
+      "name": "mo_02_Data Center_DX cooled_without_ASE_2N_heterogenous - Figure",
+      "type": "Submodule",
+      "active": true,
+      "path": "01.00_J1_Journal_1/01.0E.02_mo_02_Data_Center_DX_cooled_without_ASE_2N_heterogenous",
+      "description": "mo_02_Data Center_DX cooled_without_ASE_2N_heterogenous - Figure",
+      "ext_link": "https://docs.google.com/drawings/d/1VAgHuu_4VnfL4T_cU6duW2wWpVX538gFcr-0SRtqDsU/edit"
+    },
+    "01.0E.03": {
+      "id": "01.0E.03",
+      "name": "mo_03_Data Center_DX cooled_without_ASE_5N_heterogenous - Figure",
+      "type": "Submodule",
+      "active": true,
+      "path": "01.00_J1_Journal_1/01.0E.03_mo_03_Data_Center_DX_cooled_without_ASE_5N_heterogenous",
+      "description": "mo_03_Data Center_DX cooled_without_ASE_5N_heterogenous - Figure"
+    },
+    "01.0E.04": {
+      "id": "01.0E.04",
+      "name": "mo_EX_Data Center_DX cooled_DX_with_Airside_Economizer_example - Figure",
+      "type": "Submodule",
+      "active": true,
+      "path": "01.00_J1_Journal_1/01.0E.04_mo_EX_Data_Center_DX_cooled_DX_with_Airside_Economizer_example",
+      "description": "mo_EX_Data Center_DX cooled_DX_with_Airside_Economizer_example - Figure",
+      "ext_link": "https://docs.google.com/drawings/d/1nfyLh7DAp53fi-S27shJ-dVwPKz6YVfqwWtNyUwd_Lk/edit"
+    },
+    "01.0F.00": {
+      "id": "01.0F.00",
       "name": "Scenario Library",
       "type": "Submodule",
       "active": true,
       "path": "01.00_J1_Journal_1/01.0F_Scenario_Library",
-      "description": "Scenario Library - Read Sheet: Download Data from Sheet 'scenario_library' - then process data into a neat table. https://docs.google.com/spreadsheets/d/1q_i0d0X4bdCIv_1Cr6pmbcj4iRqMcsYiPjCxK62E1cA/edit?gid=1793100996#gid=1793100996"
+      "description": "Read Sheet- Donwload Data from Sheet \"scenarios_libary\" - then process data into a neat table",
+      "ext_link": "https://docs.google.com/spreadsheets/d/1q_i0d0X4bdCIv_1Cr6pmbcj4iRqMcsYiPjCxK62E1cA/edit?gid=1793100996#gid=1793100996"
     },
-    "01.0G": {
-      "id": "01.0G",
+    "01.0I.00": {
+      "id": "01.0I.00",
+      "name": "J1 Scenario Figure",
+      "type": "Submodule",
+      "active": true,
+      "path": "01.00_J1_Journal_1/01.0I_J1_Scenario_Figure",
+      "description": "J1 Scenario Figure",
+      "ext_link": "https://docs.google.com/drawings/d/1yxEiJpmp-G71Q5vBqITcSNmljBuQpgEfpnSNn-ibufU/edit"
+    },
+    "01.0J.00": {
+      "id": "01.0J.00",
+      "name": "State Graph Overall Figure",
+      "type": "Submodule",
+      "active": true,
+      "path": "01.00_J1_Journal_1/01.0J_State_Graph_Overall_Figure",
+      "description": "State Graph Overall Figure",
+      "ext_link": "https://docs.google.com/drawings/d/1nawQ1uprUyp6_kGVGRTbLzQci2iMbhe1PNI2znD9t6w/edit"
+    },
+    "01.0J.01": {
+      "id": "01.0J.01",
+      "name": "State Graph Level 1 - Main Versus Supplemental",
+      "type": "Submodule",
+      "active": true,
+      "path": "01.00_J1_Journal_1/01.0J.01_State_Graph_Level_1_Main_Versus_Supplemental",
+      "description": "State Graph Level 1 - Main Versus Supplemental",
+      "ext_link": "https://docs.google.com/drawings/d/1fy1bPfi4FScOdxKH-3b1_aKnuuwHpzuG1nRr3hpYZDk/edit"
+    },
+    "01.0X.02": {
+      "id": "01.0X.02",
+      "name": "State Graph Level 2 - Supplemental Substates",
+      "type": "Submodule",
+      "active": true,
+      "path": "01.00_J1_Journal_1/01.0X.02_State_Graph_Level_2_Supplemental_Substates",
+      "description": "State Graph Level 2 - Supplemental Substates",
+      "ext_link": "https://docs.google.com/drawings/d/1eu_RK7oymMdg6pZ003owGzOp5_vA9Jba4ZTFWb3ee_4/edit"
+    },
+    "01.0X.03": {
+      "id": "01.0X.03",
+      "name": "State Graph Level 3 - Equipment Level Substates",
+      "type": "Submodule",
+      "active": true,
+      "path": "01.00_J1_Journal_1/01.0X.03_State_Graph_Level_3_Equipment_Level_Substates",
+      "description": "State Graph Level 3 - Equipment Level Substates",
+      "ext_link": "https://docs.google.com/drawings/d/1j12RnLvXYSndzEDzwFp96fsW6ErBFeQOcnaezS2jszw/edit"
+    },
+    "01.0G.00": {
+      "id": "01.0G.00",
       "name": "Simulation Library",
       "type": "Submodule",
       "active": true,
       "path": "01.00_J1_Journal_1/01.0G_Simulation_Library",
-      "description": "Simulation Library - Read Sheet: Download Data from Sheet 'simulation_library' - then process data into a neat table. https://docs.google.com/spreadsheets/d/1q_i0d0X4bdCIv_1Cr6pmbcj4iRqMcsYiPjCxK62E1cA/edit?gid=1793100996#gid=1793100996"
+      "description": "Read Sheet- Donwload Data from Sheet \"simulation_libary\" - then process data into a neat table",
+      "ext_link": "https://docs.google.com/spreadsheets/d/1q_i0d0X4bdCIv_1Cr6pmbcj4iRqMcsYiPjCxK62E1cA/edit?gid=1793100996#gid=1793100996"
     },
-    "01.0E.1": {
-      "id": "01.0E.1",
-      "name": "Scenario_1",
-      "type": "Submodule",
-      "active": false,
-      "path": "01.00_J1_Journal_1/01.0E.1_Scenario_1",
-      "description": "Scenario 1 analysis and results"
-    },
-    "01.01": {
-      "id": "01.01",
+    "01.01.00": {
+      "id": "01.01.00",
       "name": "Simulation 1. Model_1_Scenario_1",
       "type": "Module",
-      "active": true,
+      "active": false,
       "path": "01.01_Simulation_1_Model_1_Scenario_1",
-      "description": "Simulation 1 - Download Link: https://docs.google.com/drawings/d/17F4UI7aX-wR1IsW_iglvUHX2LfB_NByiMFJLqZkAKQM/edit. Insert png into pdf as Figure. Baseline AI - No Performance Curve. Data: Energy, Power, Room Temperature, Supply and Return Water Temperature, PUE."
+      "description": "Simulation 1. Model_1_Scenario_1 - DEVELOPMENT",
+      "ext_link": "https://docs.google.com/drawings/d/17F4UI7aX-wR1IsW_iglvUHX2LfB_NByiMFJLqZkAKQM/edit"
     },
     "01.01.00": {
       "id": "01.01.00",
       "name": "Simulation Input Summary",
       "type": "Submodule",
-      "active": true,
+      "active": false,
       "path": "01.01_Simulation_1_Model_1_Scenario_1/01.01.00_Simulation_Input_Summary",
-      "description": "Simulation input parameters and configuration summary"
+      "description": "Simulation Input Summary - DEVELOPMENT"
+    },
+    "01.01.0D": {
+      "id": "01.01.0D",
+      "name": "simulation_data_csv",
+      "type": "Submodule",
+      "active": false,
+      "path": "01.01_Simulation_1_Model_1_Scenario_1/01.01.0D_simulation_data_csv",
+      "description": "Download Link - process a fresh csv from google drive link. ensuring up to date data and I can swap out the links via Google Drive",
+      "ext_link": "https://drive.google.com/file/d/1M3j1jGtYs6W3xJhjLGt5IbbQOoQ5mAKq/view?usp=drive_link"
     },
     "01.01.01": {
       "id": "01.01.01",
-      "name": "mo_01_Data Center_DX cooled_without_ASE_1N_homogenous",
+      "name": "Figure Group 1",
       "type": "Submodule",
-      "active": true,
-      "path": "01.01_Simulation_1_Model_1_Scenario_1/01.01.01_Data_Center_DX_Cooled",
-      "description": "Data Center DX Cooled Model - Download Link: https://docs.google.com/drawings/d/1P6be-G9qq5yPdPBGwFF-H38EXmlyKe2j0QvuKAm04kg/edit. Insert png into pdf as Figure."
+      "active": false,
+      "path": "01.01_Simulation_1_Model_1_Scenario_1/01.01.01_Figure_Group_1",
+      "description": "Figure Group 1 - DEVELOPMENT"
     },
     "01.01.02": {
       "id": "01.01.02",
-      "name": "J1 Data Center Room Volume",
+      "name": "Figure Group 2",
       "type": "Submodule",
-      "active": true,
-      "path": "01.01_Simulation_1_Model_1_Scenario_1/01.01.02_Data_Center_Room_Volume",
-      "description": "J1 Data Center Room Volume - Download Link: https://docs.google.com/drawings/d/1ZgghbDOSyghwulohx7NoQ19p9pPdS2nZlsCwmFUxMHA/edit. Insert png into pdf as Figure."
+      "active": false,
+      "path": "01.01_Simulation_1_Model_1_Scenario_1/01.01.02_Figure_Group_2",
+      "description": "Figure Group 2 - DEVELOPMENT"
     },
     "01.01.03": {
       "id": "01.01.03",
-      "name": "J1 IT Load",
+      "name": "Figure Group 3",
       "type": "Submodule",
-      "active": true,
-      "path": "01.01_Simulation_1_Model_1_Scenario_1/01.01.03_IT_Load",
-      "description": "J1 IT Load - Python script generates PNG of IT load analysis, then inserts into PDF as Figure."
+      "active": false,
+      "path": "01.01_Simulation_1_Model_1_Scenario_1/01.01.03_Figure_Group_3",
+      "description": "Figure Group 3 - DEVELOPMENT"
     },
-    "01.03": {
-      "id": "01.03",
-      "name": "simulation_data_csv",
-      "type": "Submodule",
-      "active": true,
-      "path": "01.01_Simulation_1_Model_1_Scenario_1/01.03_Simulation_Data_CSV",
-      "description": "Simulation Data CSV Processing - Download Link: https://drive.google.com/file/d/1M3j1jGtYs6W3xJhjLGt5IbbQOoQ5mAKq/view?usp=drive_link. Process a fresh CSV from Google Drive link, ensuring up to date data and I can swap out the links via Google Drive."
-    },
-    "01.04": {
-      "id": "01.04",
-      "name": "Figure 1 - Room Temperature Versus Timestep",
-      "type": "Submodule",
-      "active": true,
-      "path": "01.01_Simulation_1_Model_1_Scenario_1/01.04_Room_Temperature_Figure",
-      "description": "Professional PDF generation for Room Temperature Versus Timestep analysis"
-    },
-    "01.02": {
-      "id": "01.02",
+    "01.02.00": {
+      "id": "01.02.00",
       "name": "Simulation 2. Model_2_Scenario_1",
       "type": "Module",
-      "active": true,
+      "active": false,
       "path": "01.02_Simulation_2_Model_2_Scenario_1",
-      "description": "Simulation 2 - Performance Curve/Staging Analysis"
+      "description": "Simulation 2. Model_2_Scenario_1 - DEVELOPMENT"
     },
     "01.02.00": {
       "id": "01.02.00",
       "name": "Simulation Input Summary",
       "type": "Submodule",
-      "active": true,
+      "active": false,
       "path": "01.02_Simulation_2_Model_2_Scenario_1/01.02.00_Simulation_Input_Summary",
-      "description": "Simulation 2 input parameters and configuration summary"
+      "description": "Simulation Input Summary - DEVELOPMENT"
+    },
+    "01.02.0D": {
+      "id": "01.02.0D",
+      "name": "simulation_data_csv",
+      "type": "Submodule",
+      "active": false,
+      "path": "01.02_Simulation_2_Model_2_Scenario_1/01.02.0D_simulation_data_csv",
+      "description": "Download Link - process a fresh csv from google drive link. ensuring up to date data and I can swap out the links via Google Drive",
+      "ext_link": "https://drive.google.com/file/d/1M3j1jGtYs6W3xJhjLGt5IbbQOoQ5mAKq/view?usp=drive_link"
     },
     "01.02.01": {
       "id": "01.02.01",
-      "name": "Model",
+      "name": "Figure Group 1",
       "type": "Submodule",
-      "active": true,
-      "path": "01.02_Simulation_2_Model_2_Scenario_1/01.02.01_Model",
-      "description": "Model - Download Link: https://docs.google.com/drawings/d/1Gnj8q1U-MqWTPZfZLIMfJChh5iMW2DC3f9drRm8MhNU/edit. Insert png into pdf as Figure."
+      "active": false,
+      "path": "01.02_Simulation_2_Model_2_Scenario_1/01.02.01_Figure_Group_1",
+      "description": "Figure Group 1 - DEVELOPMENT"
     },
     "01.02.02": {
       "id": "01.02.02",
-      "name": "simulation_data_csv",
+      "name": "Figure Group 2",
       "type": "Submodule",
-      "active": true,
-      "path": "01.02_Simulation_2_Model_2_Scenario_1/01.02.02_Simulation_Data_CSV",
-      "description": "Simulation 2 Data CSV Processing - Download Link: https://drive.google.com/file/d/1_CV-YHWUw2477T0PsaiXoErSM0hgoUvA/view?usp=sharing. Process a fresh CSV from Google Drive link, ensuring up to date data and I can swap out the links via Google Drive. NEW DATA SOURCE FOR SIMULATION 2."
+      "active": false,
+      "path": "01.02_Simulation_2_Model_2_Scenario_1/01.02.02_Figure_Group_2",
+      "description": "Figure Group 2 - DEVELOPMENT"
     },
     "01.02.03": {
       "id": "01.02.03",
-      "name": "Figure 1 - Room Temperature Versus Timestep",
+      "name": "Figure Group 3",
       "type": "Submodule",
       "active": true,
-      "path": "01.02_Simulation_2_Model_2_Scenario_1/01.02.03_Room_Temperature_Figure",
-      "description": "Simulation 2 Professional PDF generation for Room Temperature Versus Timestep analysis"
+      "path": "01.02_Simulation_2_Model_2_Scenario_1/01.02.03_Figure_Group_3",
+      "description": "Figure Group 3 - J1 IT Load - IT Load Geneartion Script"
     },
-    "01.05": {
-      "id": "01.05",
-      "name": "Annual",
-      "type": "Submodule",
-      "active": true,
-      "path": "01.01_Simulation_1_Model_1_Scenario_1/01.02_Annual",
-      "description": "Annual simulation analysis"
+    "01.03.00": {
+      "id": "01.03.00",
+      "name": "Simulation 3. Model_3_Scenario_1",
+      "type": "Module",
+      "active": false,
+      "path": "01.03_Simulation_3_Model_3_Scenario_1",
+      "description": "Simulation 3. Model_3_Scenario_1 - DEVELOPMENT"
     },
-    "01.06": {
-      "id": "01.06",
-      "name": "Typical Week",
+    "01.03.00": {
+      "id": "01.03.00",
+      "name": "Simulation Input Summary",
       "type": "Submodule",
-      "active": true,
-      "path": "01.01_Simulation_1_Model_1_Scenario_1/01.03_Typical_Week",
-      "description": "Typical week simulation analysis"
+      "active": false,
+      "path": "01.03_Simulation_3_Model_3_Scenario_1/01.03.00_Simulation_Input_Summary",
+      "description": "Simulation Input Summary - DEVELOPMENT"
     },
-    "01.07": {
-      "id": "01.07",
-      "name": "Critical Day",
+    "01.03.0D": {
+      "id": "01.03.0D",
+      "name": "simulation_data_csv",
       "type": "Submodule",
-      "active": true,
-      "path": "01.01_Simulation_1_Model_1_Scenario_1/01.05_Critical_Day",
-      "description": "Critical day simulation analysis"
+      "active": false,
+      "path": "01.03_Simulation_3_Model_3_Scenario_1/01.03.0D_simulation_data_csv",
+      "description": "Download Link - process a fresh csv from google drive link. ensuring up to date data and I can swap out the links via Google Drive",
+      "ext_link": "https://drive.google.com/file/d/1M3j1jGtYs6W3xJhjLGt5IbbQOoQ5mAKq/view?usp=drive_link"
     },
-    "01.08": {
-      "id": "01.08",
-      "name": "Results Summary",
+    "01.03.01": {
+      "id": "01.03.01",
+      "name": "Figure Group 1",
+      "type": "Submodule",
+      "active": false,
+      "path": "01.03_Simulation_3_Model_3_Scenario_1/01.03.01_Figure_Group_1",
+      "description": "Figure Group 1 - DEVELOPMENT"
+    },
+    "01.03.02": {
+      "id": "01.03.02",
+      "name": "Figure Group 2",
+      "type": "Submodule",
+      "active": false,
+      "path": "01.03_Simulation_3_Model_3_Scenario_1/01.03.02_Figure_Group_2",
+      "description": "Figure Group 2 - DEVELOPMENT"
+    },
+    "01.03.03": {
+      "id": "01.03.03",
+      "name": "Figure Group 3",
+      "type": "Submodule",
+      "active": false,
+      "path": "01.03_Simulation_3_Model_3_Scenario_1/01.03.03_Figure_Group_3",
+      "description": "Figure Group 3 - DEVELOPMENT"
+    },
+    "02.00.00": {
+      "id": "02.00.00",
+      "name": "J2 - Journal 2 - Cover",
       "type": "Submodule",
       "active": true,
-      "path": "01.01_Simulation_1_Model_1_Scenario_1/01.05_Results_Summary",
-      "description": "Results summary and analysis"
+      "path": "02.00_J2_Journal_2_Cover",
+      "description": "J2 - Journal 2 - Cover"
+    },
+    "02.00.0C": {
+      "id": "02.00.0C",
+      "name": "J1 Cover",
+      "type": "Submodule",
+      "active": false,
+      "path": "02.00_J2_Journal_2_Cover/02.00.0C_J1_Cover",
+      "description": "Copy form Sectio 01.00.00C - but J2 A study on Performance Curves in DX CRAC Units in Data Center Rooms"
+    },
+    "02.0A.00": {
+      "id": "02.0A.00",
+      "name": "Abstract",
+      "type": "Submodule",
+      "active": false,
+      "path": "02.00_J2_Journal_2_Cover/02.0A_Abstract",
+      "description": "Copy from.- 01.0A.00"
+    },
+    "02.0B.00": {
+      "id": "02.0B.00",
+      "name": "Graphical Abstract",
+      "type": "Submodule",
+      "active": false,
+      "path": "02.00_J2_Journal_2_Cover/02.0B_Graphical_Abstract",
+      "description": "Download Link- Insert png into pdf as Figure. Copy From. 01.0B.00-",
+      "ext_link": "https://docs.google.com/drawings/d/162LHpeCMpzYGAQUVwd5oo3rQkTnFHDDPhSdCbpxtwYo/edit"
+    },
+    "03.00.00": {
+      "id": "03.00.00",
+      "name": "Appendix",
+      "type": "Module",
+      "active": true,
+      "path": "03.00_Appendix",
+      "description": "Appendix"
+    },
+    "03.01.01": {
+      "id": "03.01.01",
+      "name": "J1 Data Center Room Volume",
+      "type": "Submodule",
+      "active": true,
+      "path": "03.00_Appendix/03.01.01_J1_Data_Center_Room_Volume",
+      "description": "Download Link - Insert png into pdf as Figure.",
+      "ext_link": "https://docs.google.com/drawings/d/1ZgghbDOSyghwulohx7NoQ19p9pPdS2nZlsCwmFUxMHA/edit"
+    },
+    "0A.00": {
+      "id": "0A.00",
+      "name": "Appendix",
+      "type": "Module",
+      "active": true,
+      "path": "0A.00_Appendix",
+      "description": "Appendix"
+    },
+    "0A.0A": {
+      "id": "0A.0A",
+      "name": "Abbreviations",
+      "type": "Submodule",
+      "active": true,
+      "path": "0A.00_Appendix/0A.0A_Abbreviations",
+      "description": "Abbreviations"
+    },
+    "0A.0C": {
+      "id": "0A.0C",
+      "name": "Calculations",
+      "type": "Submodule",
+      "active": true,
+      "path": "0A.00_Appendix/0A.0C_Calculations",
+      "description": "Download Word Doc",
+      "ext_link": "https://docs.google.com/document/d/1gR4Twhu6ij_TLThOxr1HbQaHhJhZ9Dy42iLIwDR91HE/edit?tab=t.0"
+    },
+    "0A.0F": {
+      "id": "0A.0F",
+      "name": "Figures",
+      "type": "Submodule",
+      "active": true,
+      "path": "0A.00_Appendix/0A.0F_Figures",
+      "description": "Figures"
+    },
+    "0A.0Z": {
+      "id": "0A.0Z",
+      "name": "General References",
+      "type": "Submodule",
+      "active": true,
+      "path": "0A.00_Appendix/0A.0Z_General_References",
+      "description": "General References"
     },
     "0R.00": {
       "id": "0R.00",
@@ -245,174 +448,95 @@
       "type": "Module",
       "active": true,
       "path": "0R.00_References",
-      "description": "References module"
-    },
-    "0R.0A": {
-      "id": "0R.0A",
-      "name": "Abbreviations",
-      "type": "Submodule",
-      "active": true,
-      "path": "0R.00_References/0R.0A_Abbreviations",
-      "description": "Abbreviations and acronyms"
+      "description": "References"
     },
     "0R.01": {
       "id": "0R.01",
-      "name": "J1 References",
+      "name": "Master References",
       "type": "Submodule",
       "active": true,
-      "path": "0R.00_References/0R.01_J1_References",
-      "description": "J1 specific references"
+      "path": "0R.00_References/0R.01_Master_References",
+      "description": "Master References"
     },
-    "0R.0Z": {
-      "id": "0R.0Z",
-      "name": "General References",
-      "type": "Submodule",
-      "active": true,
-      "path": "0R.00_References/0R.0Z_General_References",
-      "description": "General references"
-    },
-    "0R.0F": {
-      "id": "0R.0F",
-      "name": "Figures",
-      "type": "Submodule",
-      "active": true,
-      "path": "0R.00_References/0R.0F_Figures",
-      "description": "Figures and diagrams"
-    },
-    "0R.0C": {
-      "id": "0R.0C",
-      "name": "Calculations",
-      "type": "Submodule",
-      "active": true,
-      "path": "0R.00_References/0R.0C_Calculations",
-      "description": "Calculations and formulas"
-    },
-    "02.01": {
-      "id": "02.01",
-      "name": "Reference Data Center Room Alerify",
-      "type": "Module",
-      "active": false,
-      "path": "02.01_Reference_Data_Center_Room_Alerify",
-      "description": "Reference data center room analysis"
-    },
-    "02.01.01": {
-      "id": "02.01.01",
-      "name": "Summary",
-      "type": "Submodule",
-      "active": false,
-      "description": "Summary of reference data center"
-    },
-    "02.01.02": {
-      "id": "02.01.02",
-      "name": "Equipment Analysis",
-      "type": "Submodule",
-      "active": false,
-      "description": "Equipment analysis for reference data center"
-    },
-    "02.01.03": {
-      "id": "02.01.03",
-      "name": "Performance Data",
-      "type": "Submodule",
-      "active": false,
-      "description": "Performance data analysis"
-    },
-    "02.01.04": {
-      "id": "02.01.04",
-      "name": "Energy Analysis",
-      "type": "Submodule",
-      "active": false,
-      "description": "Energy analysis for reference data center"
-    },
-    "02.01.05": {
-      "id": "02.01.05",
-      "name": "Thermal Analysis",
-      "type": "Submodule",
-      "active": false,
-      "description": "Thermal analysis for reference data center"
-    },
-    "02.01.06": {
-      "id": "02.01.06",
-      "name": "Control Analysis",
-      "type": "Submodule",
-      "active": false,
-      "description": "Control system analysis"
-    },
-    "02.01.07": {
-      "id": "02.01.07",
-      "name": "Optimization Results",
-      "type": "Submodule",
-      "active": false,
-      "description": "Optimization results analysis"
-    },
-    "02.01.08": {
-      "id": "02.01.08",
-      "name": "Conclusions",
-      "type": "Submodule",
-      "active": false,
-      "description": "Conclusions from reference data center analysis"
-    },
-    "02.0Z": {
-      "id": "02.0Z",
-      "name": "DX Economizer Sample",
-      "type": "Module",
-      "active": false,
-      "path": "02.0Z_DX_Economizer_Sample",
-      "description": "DX Economizer sample analysis"
-    },
-    "0Z.00": {
-      "id": "0Z.00",
-      "name": "Google Sheet Helper Functions",
+    "0Y.00": {
+      "id": "0Y.00",
+      "name": "Python Helper Scripts",
       "type": "Module",
       "active": true,
-      "path": "0Z.00_Google_Sheet_Helper_Functions",
-      "description": "Google Sheet helper functions"
+      "path": "0Y.00_Python_Helper_Scripts",
+      "description": "Python Helper Scripts"
     },
-    "0Z.0A": {
-      "id": "0Z.0A",
-      "name": "Read",
+    "0Y.01.00": {
+      "id": "0Y.01.00",
+      "name": "Group 1 Data",
+      "type": "Submodule",
+      "active": false,
+      "path": "0Y.00_Python_Helper_Scripts/0Y.01.00_Group_1_Data",
+      "description": "Read Data Series."
+    },
+    "0Y.01.01": {
+      "id": "0Y.01.01",
+      "name": "Group 1 - Plot 1.01-06 - Room Temperature Versus Timestep Data",
+      "type": "Submodule",
+      "active": false,
+      "path": "0Y.00_Python_Helper_Scripts/0Y.01.01_Group_1_Plot_1_01_06_Room_Temperature_Versus_Timestep_Data",
+      "description": "Group 1 - Plot 1.01-06 - Room Temperature Versus Timestep Data ts_01_.ANNUAL ts_02_.TYPICALWEEK1-summer ts_03_.TYPICALWEEK2-spring ts_04_.TYPICALWEEK3-fall ts_05_.TYPICALWEEK4-winter ts_06_.CRITICALday"
+    },
+    "0Y.02.00": {
+      "id": "0Y.02.00",
+      "name": "Group 2 Data",
+      "type": "Submodule",
+      "active": false,
+      "path": "0Y.00_Python_Helper_Scripts/0Y.02.00_Group_2_Data",
+      "description": "Read Data Series."
+    },
+    "0Y.03.00": {
+      "id": "0Y.03.00",
+      "name": "Group 3 Data",
+      "type": "Submodule",
+      "active": false,
+      "path": "0Y.00_Python_Helper_Scripts/0Y.03.00_Group_3_Data",
+      "description": "Read Data Series."
+    },
+    "0Y.0z.00": {
+      "id": "0Y.0z.00",
+      "name": "Pylatex - Table Generater Function",
+      "type": "Submodule",
+      "active": false,
+      "path": "0Y.00_Python_Helper_Scripts/0Y.0z.00_Pylatex_Table_Generater_Function",
+      "description": "Pylatex - Table Generater Function"
+    },
+    "0Y.0z.01": {
+      "id": "0Y.0z.01",
+      "name": "Read GSheet Update Internal db.",
       "type": "Submodule",
       "active": true,
-      "path": "0Z.00_Google_Sheet_Helper_Functions/0Z.0A_Read",
-      "description": "Read operations for Google Sheets"
+      "path": "0Y.00_Python_Helper_Scripts/0Y.0z.01_Read_GSheet_Update_Internal_db",
+      "description": "Read the GSheet. Download Main. Parse into internal DB for active/inactive modules to run."
     },
-    "0Z.0B": {
-      "id": "0Z.0B",
+    "0Y.0z.02": {
+      "id": "0Y.0z.02",
+      "name": "Read GSheet Update Internal db.",
+      "type": "Submodule",
+      "active": true,
+      "path": "0Y.00_Python_Helper_Scripts/0Y.0z.02_Read_GSheet_Update_Internal_db",
+      "description": "Read GSheet Update Internal db."
+    },
+    "0Y.0z.03": {
+      "id": "0Y.0z.03",
       "name": "Write",
       "type": "Submodule",
       "active": true,
-      "path": "0Z.00_Google_Sheet_Helper_Functions/0Z.0B_Write",
-      "description": "Write operations for Google Sheets"
-    },
-    "0Z.0X": {
-      "id": "0Z.0X",
-      "name": "misc Gsheet interactive scripts",
-      "type": "Submodule series",
-      "active": true,
-      "path": "0Z.00_Google_Sheet_Helper_Functions/0Z.0X_Misc_Google_Sheet_Interactive_Scripts",
-      "description": "misc Gsheet interactive scripts here"
-    },
-    "01.0C_Legacy": {
-      "id": "01.0C_Legacy",
-      "name": "Problem System Model (Legacy)",
-      "type": "Submodule",
-      "active": false,
-      "path": "legacy/appendix/01.0C_Problem_System_Model_Legacy",
-      "description": "Problem System Model - Legacy module moved to appendix. Download Link: https://docs.google.com/drawings/d/1Mx3Uug0W3zOUvEeE9tmppbM0gTn-0mD_vgZJv6hXcCo/edit. Insert png into pdf as Figure."
-    },
-    "01.0D_Legacy": {
-      "id": "01.0D_Legacy",
-      "name": "Model Library Diagram (Legacy)",
-      "type": "Submodule",
-      "active": false,
-      "path": "legacy/appendix/01.0D_Model_Library_Diagram_Legacy",
-      "description": "Model Library Diagram - Legacy module moved to appendix. Download Link: https://docs.google.com/drawings/d/1la5TOLOvfLjC9-IUAdIHMXR63o-SdUFJeVahzvAO0Fk/edit. Insert png into pdf as Figure."
+      "path": "0Y.00_Python_Helper_Scripts/0Y.0z.03_Write",
+      "description": "Template code to write to columns in spreadsheet as needed"
     }
   },
   "metadata": {
-    "created": "2025-08-16",
-    "version": "1.0",
-    "description": "Module inputs database for J1 PhD Dissertation Notebook - Updated with J1 focus starting with Abstract",
-    "focus": "J1 - Journal 1 starting with Abstract module",
-    "priority_modules": ["01.0A", "01.0B", "01.00"]
+    "created": "2025-09-09",
+    "version": "2.0.0",
+    "description": "Module inputs database for J1 PhD Dissertation Notebook - v2.0.0 restructured",
+    "focus": "J1 - Journal 1 with comprehensive module structure",
+    "priority_modules": ["00.00.00", "01.00.00", "01.0A.00", "01.0B.00", "01.0D.00", "01.0E.00", "01.0F.00", "01.0G.00"],
+    "restructure_notes": "Major restructure to align with new module numbering system. Many modules marked as DEVELOPMENT for future implementation."
   }
 }
