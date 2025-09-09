@@ -85,7 +85,7 @@
       "type": "Submodule",
       "active": false,
       "path": "01.00_J1_Journal_1/01.0C_Simulation_Summary",
-      "description": "Simulation Summary - DEVELOPMENT"
+      "description": "Simulation Summary - DEVELOPMENT - missing placeholder cover"
     },
     "01.0D.00": {
       "id": "01.0D.00",
@@ -129,7 +129,8 @@
       "type": "Submodule",
       "active": true,
       "path": "01.00_J1_Journal_1/01.0E.03_mo_03_Data_Center_DX_cooled_without_ASE_5N_heterogenous",
-      "description": "mo_03_Data Center_DX cooled_without_ASE_5N_heterogenous - Figure"
+      "description": "mo_03_Data Center_DX cooled_without_ASE_5N_heterogenous - Figure",
+      "ext_link": "https://docs.google.com/drawings/d/1N4VyZhlL-I0Ky7bjjih_uh-huLqCO324Y9C9czG7aXA/edit"
     },
     "01.0E.04": {
       "id": "01.0E.04",
@@ -202,6 +203,51 @@
       "path": "01.00_J1_Journal_1/01.0G_Simulation_Library",
       "description": "Read Sheet- Donwload Data from Sheet \"simulation_libary\" - then process data into a neat table",
       "ext_link": "https://docs.google.com/spreadsheets/d/1q_i0d0X4bdCIv_1Cr6pmbcj4iRqMcsYiPjCxK62E1cA/edit?gid=1793100996#gid=1793100996"
+    },
+    "01.0I.00": {
+      "id": "01.0I.00",
+      "name": "J1 Scenario Figure",
+      "type": "Submodule",
+      "active": true,
+      "path": "01.00_J1_Journal_1/01.0I_J1_Scenario_Figure",
+      "description": "J1 Scenario Figure",
+      "ext_link": "https://docs.google.com/drawings/d/1yxEiJpmp-G71Q5vBqITcSNmljBuQpgEfpnSNn-ibufU/edit"
+    },
+    "01.0J.00": {
+      "id": "01.0J.00",
+      "name": "State Graph Overall Figure",
+      "type": "Submodule",
+      "active": true,
+      "path": "01.00_J1_Journal_1/01.0J_State_Graph_Overall_Figure",
+      "description": "State Graph Overall Figure",
+      "ext_link": "https://docs.google.com/drawings/d/1nawQ1uprUyp6_kGVGRTbLzQci2iMbhe1PNI2znD9t6w/edit"
+    },
+    "01.0J.01": {
+      "id": "01.0J.01",
+      "name": "State Graph Level 1 - Main Versus Supplemental",
+      "type": "Submodule",
+      "active": true,
+      "path": "01.00_J1_Journal_1/01.0J.01_State_Graph_Level_1_Main_Versus_Supplemental",
+      "description": "State Graph Level 1 - Main Versus Supplemental",
+      "ext_link": "https://docs.google.com/drawings/d/1fy1bPfi4FScOdxKH-3b1_aKnuuwHpzuG1nRr3hpYZDk/edit"
+    },
+    "01.0X.02": {
+      "id": "01.0X.02",
+      "name": "State Graph Level 2 - Supplemental Substates",
+      "type": "Submodule",
+      "active": true,
+      "path": "01.00_J1_Journal_1/01.0X.02_State_Graph_Level_2_Supplemental_Substates",
+      "description": "State Graph Level 2 - Supplemental Substates",
+      "ext_link": "https://docs.google.com/drawings/d/1eu_RK7oymMdg6pZ003owGzOp5_vA9Jba4ZTFWb3ee_4/edit"
+    },
+    "01.0X.03": {
+      "id": "01.0X.03",
+      "name": "State Graph Level 3 - Equipment Level Substates",
+      "type": "Submodule",
+      "active": true,
+      "path": "01.00_J1_Journal_1/01.0X.03_State_Graph_Level_3_Equipment_Level_Substates",
+      "description": "State Graph Level 3 - Equipment Level Substates",
+      "ext_link": "https://docs.google.com/drawings/d/1j12RnLvXYSndzEDzwFp96fsW6ErBFeQOcnaezS2jszw/edit"
     },
     "01.01.00": {
       "id": "01.01.00",
@@ -311,14 +357,6 @@
     },
     "01.02.03": {
       "id": "01.02.03",
-      "name": "Figure Group 3",
-      "type": "Submodule",
-      "active": false,
-      "path": "01.02_Simulation_2_Model_2_Scenario_1/01.02.03_Figure_Group_3",
-      "description": "Figure Group 3 - DEVELOPMENT"
-    },
-    "J1_IT_Load": {
-      "id": "J1_IT_Load",
       "name": "J1 IT Load",
       "type": "Submodule",
       "active": true,
