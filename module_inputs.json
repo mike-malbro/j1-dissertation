@@ -205,20 +205,35 @@
     },
     "01.01.00": {
       "id": "01.01.00",
-      "name": "Simulation 1. Model_1_Scenario_1",
-      "type": "Module",
-      "active": false,
-      "path": "01.01_Simulation_1_Model_1_Scenario_1",
-      "description": "Simulation 1. Model_1_Scenario_1 - DEVELOPMENT",
-      "ext_link": "https://docs.google.com/drawings/d/17F4UI7aX-wR1IsW_iglvUHX2LfB_NByiMFJLqZkAKQM/edit"
-    },
-    "01.01.00": {
-      "id": "01.01.00",
       "name": "Simulation Input Summary",
       "type": "Submodule",
       "active": false,
       "path": "01.01_Simulation_1_Model_1_Scenario_1/01.01.00_Simulation_Input_Summary",
       "description": "Simulation Input Summary - DEVELOPMENT"
+    },
+    "01.01.01": {
+      "id": "01.01.01",
+      "name": "Figure Group 1",
+      "type": "Submodule",
+      "active": false,
+      "path": "01.01_Simulation_1_Model_1_Scenario_1/01.01.01_Figure_Group_1",
+      "description": "Figure Group 1 - DEVELOPMENT"
+    },
+    "01.01.02": {
+      "id": "01.01.02",
+      "name": "Figure Group 2",
+      "type": "Submodule",
+      "active": false,
+      "path": "01.01_Simulation_1_Model_1_Scenario_1/01.01.02_Figure_Group_2",
+      "description": "Figure Group 2 - DEVELOPMENT"
+    },
+    "01.01.03": {
+      "id": "01.01.03",
+      "name": "Figure Group 3",
+      "type": "Submodule",
+      "active": false,
+      "path": "01.01_Simulation_1_Model_1_Scenario_1/01.01.03_Figure_Group_3",
+      "description": "Figure Group 3 - DEVELOPMENT"
     },
     "01.01.0D": {
       "id": "01.01.0D",
@@ -298,9 +313,17 @@
       "id": "01.02.03",
       "name": "Figure Group 3",
       "type": "Submodule",
-      "active": true,
+      "active": false,
       "path": "01.02_Simulation_2_Model_2_Scenario_1/01.02.03_Figure_Group_3",
-      "description": "Figure Group 3 - J1 IT Load - IT Load Geneartion Script"
+      "description": "Figure Group 3 - DEVELOPMENT"
+    },
+    "J1_IT_Load": {
+      "id": "J1_IT_Load",
+      "name": "J1 IT Load",
+      "type": "Submodule",
+      "active": true,
+      "path": "01.02_Simulation_2_Model_2_Scenario_1/J1_IT_Load",
+      "description": "J1 IT Load - IT Load Generation Script"
     },
     "01.03.00": {
       "id": "01.03.00",
