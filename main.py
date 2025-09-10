@@ -166,6 +166,28 @@ class J1PhDStudyOrchestrator:
     def execute_j1_module(self, module_id: str, module_info: dict) -> dict:
         """Execute a J1 module with professional academic standards"""
         try:
+            # Handle metadata modules that don't have paths
+            if module_id in ['00000000', 'module_inputs.json']:
+                print(f"📋 Skipping metadata module {module_id}: {module_info['name']}")
+                return {
+                    'success': True,
+                    'module_id': module_id,
+                    'module_name': module_info['name'],
+                    'skipped': True,
+                    'reason': 'Metadata module - no execution required'
+                }
+            
+            # Check if module has a path
+            if 'path' not in module_info:
+                print(f"⚠️ Module {module_id} has no path defined - skipping")
+                return {
+                    'success': True,
+                    'module_id': module_id,
+                    'module_name': module_info['name'],
+                    'skipped': True,
+                    'reason': 'No path defined'
+                }
+            
             module_path = self.base_dir / module_info['path']
             main_file = module_path / "main.py"
             
@@ -232,7 +254,7 @@ class J1PhDStudyOrchestrator:
         all_pdfs = []
         
         for module_id, result in self.module_results.items():
-            if result['success'] and result['pdf_files']:
+            if result['success'] and 'pdf_files' in result and result['pdf_files']:
                 # Get the most recent PDF from this module
                 most_recent_pdf = max(result['pdf_files'], key=lambda x: x.stat().st_mtime)
                 all_pdfs.append(most_recent_pdf)
@@ -424,7 +446,7 @@ class J1PhDStudyOrchestrator:
                 f.write(f"{module_id:<20} {status:<10} {module_path:<40} {pdf_count:<10}\n")
                 
                 # Add detailed info
-                if result['success'] and result['pdf_files']:
+                if result['success'] and 'pdf_files' in result and result['pdf_files']:
                     f.write(f"    📄 PDFs: {[f.name for f in result['pdf_files']]}\n")
                 elif not result['success']:
                     f.write(f"    ❌ Error: {result.get('error', 'Unknown error')}\n")
@@ -849,16 +871,21 @@ class J1PhDStudyOrchestrator:
         
         # Print J1 summary
         successful_modules = [mid for mid, result in self.module_results.items() if result['success']]
-        failed_modules = [mid for mid, result in self.module_results.items() if not result['success']]
+        skipped_modules = [mid for mid, result in self.module_results.items() if result.get('skipped', False)]
+        failed_modules = [mid for mid, result in self.module_results.items() if not result['success'] and not result.get('skipped', False)]
         
         print("\n" + "=" * 80)
         print("🎯 Ph.D. STUDY ENGINEERS NOTEBOOK EXECUTION SUMMARY")
         print("=" * 80)
         print(f"📊 Total Modules Processed: {len(self.module_results)}")
         print(f"✅ Successful: {len(successful_modules)}")
+        print(f"⏭️ Skipped: {len(skipped_modules)}")
         print(f"❌ Failed: {len(failed_modules)}")
         print(f"📄 PDFs Collected: {len(all_pdfs)}")
         print(f"📄 Ph.D. Study Engineers Notebook Output: {dissertation_pdf}")
+        
+        if skipped_modules:
+            print(f"\n⏭️ Skipped Modules: {', '.join(skipped_modules)}")
         
         if failed_modules:
             print(f"\n❌ Failed Modules: {', '.join(failed_modules)}")
@@ -1457,7 +1484,8 @@ class J1PhDStudyOrchestrator:
                 
                 # Summary statistics
                 successful_modules = [mid for mid, result in self.module_results.items() if result['success']]
-                failed_modules = [mid for mid, result in self.module_results.items() if not result['success']]
+                skipped_modules = [mid for mid, result in self.module_results.items() if result.get('skipped', False)]
+                failed_modules = [mid for mid, result in self.module_results.items() if not result['success'] and not result.get('skipped', False)]
                 
                 y_pos = 0.8
                 plt.text(0.1, y_pos, f"Total Modules Processed: {len(self.module_results)}", fontsize=14, 
