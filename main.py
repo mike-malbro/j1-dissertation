@@ -167,7 +167,7 @@ class J1PhDStudyOrchestrator:
         """Execute a J1 module with professional academic standards"""
         try:
             # Handle metadata modules that don't have paths
-            if module_id in ['00000000', 'module_inputs.json']:
+            if module_id in ['module_inputs.json']:
                 print(f"📋 Skipping metadata module {module_id}: {module_info['name']}")
                 return {
                     'success': True,
@@ -278,15 +278,15 @@ class J1PhDStudyOrchestrator:
                 return 1  # Second priority - Module Status Overview
             elif 'table_of_contents' in name:
                 return 2  # Third priority - Table of Contents
-            elif '00.0s' in name or 'schedule' in name:
+            elif '000s0000' in name or 'schedule' in name:
                 return 3  # Fourth priority - Schedule
-            elif '00.00' in name or '00.0' in name:
+            elif '00000000' in name or '000' in name:
                 return 4  # Cover module priority
-            elif '01.00' in name or '01.0' in name:
+            elif '01000000' in name or '010' in name:
                 return 5  # Journal 1 priority
-            elif '0r.00' in name or '0r.0' in name:
+            elif '0r000000' in name or '0r' in name:
                 return 6  # References priority
-            elif '0z.00' in name or '0z.0' in name:
+            elif '0z000000' in name or '0z' in name:
                 return 7  # Google Sheet helpers priority
             else:
                 return 999  # Default priority
@@ -398,8 +398,8 @@ class J1PhDStudyOrchestrator:
                         except Exception as e:
                             print(f"   ⚠️ Could not add {pdf_file.name}: {e}")
             
-            print(f"✅ ULTIMATE BOSS PDF created: {boss_pdf}")
-            return str(boss_pdf)
+            print(f"✅ ULTIMATE BOSS PDF created: {dissertation_pdf}")
+            return str(dissertation_pdf)
             
         except Exception as e:
             print(f"❌ Matplotlib PDF creation failed: {e}")
@@ -991,9 +991,9 @@ class J1PhDStudyOrchestrator:
                             
                             # Add figure title
                             module_names = {
-                                "01.0C": "Problem System Model",
-                                "01.0B": "Graphical Abstract", 
-                                "01.0A": "Abstract Visualization"
+                                "010C0000": "Problem System Model",
+                                "010B0000": "Graphical Abstract", 
+                                "010A0000": "Abstract Visualization"
                             }
                             title = module_names.get(module_id, f"Figure {figure_number}")
                             plt.title(f"Figure {figure_number}: {title}", fontsize=16, fontweight='bold', pad=20)
@@ -1063,15 +1063,15 @@ class J1PhDStudyOrchestrator:
                     return 1  # Second priority - Module Status Overview
                 elif 'table_of_contents' in name:
                     return 2  # Third priority - Table of Contents
-                elif '00.0s' in name or 'schedule' in name:
+                elif '000s0000' in name or 'schedule' in name:
                     return 3  # Fourth priority - Schedule
-                elif '00.00' in name or '00.0' in name:
+                elif '00000000' in name or '000' in name:
                     return 4  # Cover module priority
-                elif '01.00' in name or '01.0' in name:
+                elif '01000000' in name or '010' in name:
                     return 5  # Journal 1 priority
-                elif '0r.00' in name or '0r.0' in name:
+                elif '0r000000' in name or '0r' in name:
                     return 6  # References priority
-                elif '0z.00' in name or '0z.0' in name:
+                elif '0z000000' in name or '0z' in name:
                     return 7  # Google Sheet helpers priority
                 else:
                     return 999  # Default priority
@@ -1125,10 +1125,10 @@ class J1PhDStudyOrchestrator:
                                 
                                 # Add figure title
                                 module_names = {
-                                    "01.0C": "Problem System Model",
-                                    "01.0D": "Model Library Diagram",
-                                    "01.0B": "Graphical Abstract", 
-                                    "01.0A": "Abstract Visualization"
+                                    "010C0000": "Problem System Model",
+                                    "010D0000": "Model Library Diagram",
+                                    "010B0000": "Graphical Abstract", 
+                                    "010A0000": "Abstract Visualization"
                                 }
                                 title = module_names.get(module_id, f"Figure {i}")
                                 plt.title(f"Figure {i}: {title}", fontsize=16, fontweight='bold', pad=20)
@@ -1177,13 +1177,13 @@ class J1PhDStudyOrchestrator:
                     return 0
                 elif 'table_of_contents' in name:
                     return 1
-                elif '00.00' in name or '00.0' in name:
+                elif '00000000' in name or '000' in name:
                     return 2
-                elif '01.00' in name or '01.0' in name:
+                elif '01000000' in name or '010' in name:
                     return 3
-                elif '0r.00' in name or '0r.0' in name:
+                elif '0r000000' in name or '0r' in name:
                     return 4
-                elif '0z.00' in name or '0z.0' in name:
+                elif '0z000000' in name or '0z' in name:
                     return 5
                 else:
                     return 999
@@ -1274,10 +1274,10 @@ class J1PhDStudyOrchestrator:
                                 
                                 # Add figure title
                                 module_names = {
-                                    "01.0C": "Problem System Model",
-                                    "01.0D": "Model Library Diagram",
-                                    "01.0B": "Graphical Abstract", 
-                                    "01.0A": "Abstract Visualization"
+                                    "010C0000": "Problem System Model",
+                                    "010D0000": "Model Library Diagram",
+                                    "010B0000": "Graphical Abstract", 
+                                    "010A0000": "Abstract Visualization"
                                 }
                                 title = module_names.get(module_id, f"Figure {i}")
                                 plt.title(f"Figure {i}: {title}", fontsize=16, fontweight='bold', pad=20)
@@ -1459,9 +1459,9 @@ class J1PhDStudyOrchestrator:
                             
                             # Add figure title
                             module_names = {
-                                "01.0C": "Problem System Model",
-                                "01.0B": "Graphical Abstract", 
-                                "01.0A": "Abstract Visualization"
+                                "010C0000": "Problem System Model",
+                                "010B0000": "Graphical Abstract", 
+                                "010A0000": "Abstract Visualization"
                             }
                             title = module_names.get(module_id, f"Figure {i}")
                             plt.title(f"Figure {i}: {title}", fontsize=16, fontweight='bold', pad=20)

@@ -11,6 +11,34 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 from matplotlib.backends.backend_pdf import PdfPages
 
+def wrap_text(text, max_chars):
+    """Wrap text to specified character limit"""
+    if len(text) <= max_chars:
+        return text
+    
+    words = text.split()
+    lines = []
+    current_line = ""
+    
+    for word in words:
+        if len(current_line + " " + word) <= max_chars:
+            if current_line:
+                current_line += " " + word
+            else:
+                current_line = word
+        else:
+            if current_line:
+                lines.append(current_line)
+                current_line = word
+            else:
+                lines.append(word[:max_chars])
+                current_line = word[max_chars:]
+    
+    if current_line:
+        lines.append(current_line)
+    
+    return "\n".join(lines)
+
 def load_module_config():
     """Load module configuration from module_inputs.json"""
     try:
@@ -109,7 +137,9 @@ def generate_module_status_overview():
                 # Main module - bold
                 ax.text(0.5, y_position, f"{module_id}", fontsize=11, fontweight='bold',
                         ha='left', va='center', fontfamily='Arial')
-                ax.text(2.5, y_position, f"{module_name}", fontsize=11, fontweight='bold',
+                # Handle text wrapping for long module names
+                wrapped_name = wrap_text(module_name, 45)  # 45 character limit
+                ax.text(2.5, y_position, wrapped_name, fontsize=11, fontweight='bold',
                         ha='left', va='center', fontfamily='Arial')
                 ax.text(7.0, y_position, f"{status_text}", fontsize=11, fontweight='bold',
                         ha='center', va='center', fontfamily='Arial', color=status_color)
@@ -118,7 +148,9 @@ def generate_module_status_overview():
                 # Submodule - normal weight, indented
                 ax.text(0.8, y_position, f"  {module_id}", fontsize=10, fontweight='normal',
                         ha='left', va='center', fontfamily='Arial')
-                ax.text(3.0, y_position, f"{module_name}", fontsize=10, fontweight='normal',
+                # Handle text wrapping for long submodule names
+                wrapped_name = wrap_text(module_name, 40)  # 40 character limit for submodules
+                ax.text(3.0, y_position, wrapped_name, fontsize=10, fontweight='normal',
                         ha='left', va='center', fontfamily='Arial')
                 ax.text(7.0, y_position, f"{status_text}", fontsize=10, fontweight='normal',
                         ha='center', va='center', fontfamily='Arial', color=status_color)
@@ -227,7 +259,9 @@ def generate_module_status_overview():
         if module_type == 'Module':
             ax.text(0.5, y_position, f"{module_id}", fontsize=11, fontweight='bold',
                     ha='left', va='center', fontfamily='Arial')
-            ax.text(2.5, y_position, f"{module_name}", fontsize=11, fontweight='bold',
+            # Handle text wrapping for long module names (PNG version)
+            wrapped_name = wrap_text(module_name, 45)  # 45 character limit
+            ax.text(2.5, y_position, wrapped_name, fontsize=11, fontweight='bold',
                     ha='left', va='center', fontfamily='Arial')
             ax.text(7.0, y_position, f"{status_text}", fontsize=11, fontweight='bold',
                     ha='center', va='center', fontfamily='Arial', color=status_color)
@@ -235,7 +269,9 @@ def generate_module_status_overview():
         else:
             ax.text(0.8, y_position, f"  {module_id}", fontsize=10, fontweight='normal',
                     ha='left', va='center', fontfamily='Arial')
-            ax.text(3.0, y_position, f"{module_name}", fontsize=10, fontweight='normal',
+            # Handle text wrapping for long submodule names (PNG version)
+            wrapped_name = wrap_text(module_name, 40)  # 40 character limit for submodules
+            ax.text(3.0, y_position, wrapped_name, fontsize=10, fontweight='normal',
                     ha='left', va='center', fontfamily='Arial')
             ax.text(7.0, y_position, f"{status_text}", fontsize=10, fontweight='normal',
                     ha='center', va='center', fontfamily='Arial', color=status_color)

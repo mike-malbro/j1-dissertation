@@ -14,6 +14,34 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 from matplotlib.backends.backend_pdf import PdfPages
 
+def wrap_text(text, max_chars):
+    """Wrap text to specified character limit"""
+    if len(text) <= max_chars:
+        return text
+    
+    words = text.split()
+    lines = []
+    current_line = ""
+    
+    for word in words:
+        if len(current_line + " " + word) <= max_chars:
+            if current_line:
+                current_line += " " + word
+            else:
+                current_line = word
+        else:
+            if current_line:
+                lines.append(current_line)
+                current_line = word
+            else:
+                lines.append(word[:max_chars])
+                current_line = word[max_chars:]
+    
+    if current_line:
+        lines.append(current_line)
+    
+    return "\n".join(lines)
+
 def load_config():
     """Load configuration from config.yaml"""
     config_file = Path("config.yaml")
@@ -143,7 +171,8 @@ def generate_table_of_contents():
             # Add main module
             main_module_info = active_modules.get(main_id, {'name': 'Unknown', 'type': 'Module'})
             main_text = f"{main_id} {main_module_info['name']}"
-            ax.text(0.5, y_position, main_text, fontsize=14, fontweight='normal',
+            wrapped_main_text = wrap_text(main_text, 60)  # 60 character limit
+            ax.text(0.5, y_position, wrapped_main_text, fontsize=14, fontweight='normal',
                     ha='left', va='center', fontfamily='Arial')
             ax.text(7.5, y_position, str(page_number), fontsize=14, fontweight='normal',
                     ha='right', va='center', fontfamily='Arial')
@@ -177,7 +206,8 @@ def generate_table_of_contents():
                     y_position = 9.5
                 
                 sub_text = f"  {sub_id} {sub_info['name']}"
-                ax.text(0.5, y_position, sub_text, fontsize=14, fontweight='normal',
+                wrapped_sub_text = wrap_text(sub_text, 55)  # 55 character limit for submodules
+                ax.text(0.5, y_position, wrapped_sub_text, fontsize=14, fontweight='normal',
                         ha='left', va='center', fontfamily='Arial')
                 ax.text(7.5, y_position, str(page_number), fontsize=14, fontweight='normal',
                         ha='right', va='center', fontfamily='Arial')
